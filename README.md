@@ -5,7 +5,7 @@ This repository accompanies the article "Machine Learning–Assisted SERS Nanopr
 
 For access to datasets, please contact Rashedulalam Adnan (radnan1@binghamton.edu).
 
-For any questions, issues, or collaboration opportunities, please contact Dr. Huiyuan Guo (hguo@binghamton.edu)
+For any questions, issues, or collaboration opportunities, don't hesitate to get in touch with Dr. Huiyuan Guo (hguo@binghamton.edu), Dr. Wengfang Zhao (wzhao@binghamton.edu)
 
 We welcome feedback and potential collaborations!
 
