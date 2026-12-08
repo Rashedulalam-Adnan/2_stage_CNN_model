@@ -1,6 +1,6 @@
 # Two-stage CNN for aerosol droplet pH analysis
 
-"Machine Learning–Assisted SERS Nanoprobes for Single-Droplet pH Mapping in Aerosol Droplets"  
+"Deep learning–Assisted SERS Nanoprobes for Single-Droplet pH Mapping in Aerosol Droplets"  
 This repository accompanies the article "Machine Learning–Assisted SERS Nanoprobes for Single-Droplet pH Mapping in Aerosol Droplets" and contains a Jupyter notebook that defines the two-stage CNN architecture and includes code for training and testing the models.
 
 For access to datasets, please contact Rashedulalam Adnan (radnan1@binghamton.edu).
